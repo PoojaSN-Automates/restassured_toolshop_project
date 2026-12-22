@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Toolshop API Automation Suite">
+
+    <listeners>
+        <listener class-name="com.api.automation.utils.TestListener"/>
+    </listeners>
+
+    <test name="Toolshop API Tests">
+
+        <packages>
+            <package name="com.api.tests.auth"/>
+            <package name="com.api.tests.products"/>
+            <package name="com.api.tests.brands"/>
+            <package name="com.api.tests.categories"/>
+            <package name="com.api.tests.cart"/>
+            <package name="com.api.tests.checkout"/>
+            <package name="com.api.tests.E2ETests"/>
+        </packages>
+
+    </test>
+
+</suite>

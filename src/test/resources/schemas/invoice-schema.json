@@ -1,0 +1,49 @@
+
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "required": [
+    "id",
+    "user_id",
+    "invoice_date",
+    "invoice_number",
+    "created_at",
+    "subtotal",
+    "total"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "invoice_date": {
+      "type": "string"
+    },
+    "invoice_number": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "subtotal": {
+      "type": "number"
+    },
+    "total": {
+      "type": "number"
+    },
+    "additional_discount_percentage": {
+      "type": ["number", "null"]
+    },
+    "additional_discount_amount": {
+      "type": "number"
+    },
+    "eco_discount_percentage": {
+      "type": "number"
+    },
+    "eco_discount_amount": {
+      "type": "number"
+    }
+  }
+}
