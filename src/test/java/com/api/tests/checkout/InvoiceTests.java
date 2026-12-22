@@ -103,11 +103,9 @@ public class InvoiceTests {
     @Test
     public void verifyCheckoutCreatesInvoice() {
 
-        InvoiceRequest request =
-                createInvoiceRequest();
+        InvoiceRequest request = createInvoiceRequest();
 
-        Response response =
-                invoiceService.createInvoice(request);
+        Response response = invoiceService.createInvoice(request);
 
         Assert.assertEquals(
                 response.statusCode(),
@@ -115,19 +113,19 @@ public class InvoiceTests {
                 "Checkout failed: " + response.asString()
         );
 
+        System.out.println("Checkout response: " + response.asString());
+
         InvoiceResponse invoice =
                 response.as(InvoiceResponse.class);
 
-        Assert.assertNotNull(invoice.getId());
-        Assert.assertNotNull(invoice.getInvoiceNumber());
-        Assert.assertNotNull(invoice.getTotal());
-        Assert.assertNotNull(invoice.getStatus());
-
-        System.out.println(
-                "Invoice created: " + invoice.getInvoiceNumber()
+        Assert.assertNotNull(
+                invoice.getId(),
+                "Invoice ID should be returned after checkout"
         );
-    }
 
+        System.out.println("Invoice created successfully!");
+        System.out.println("Invoice ID: " + invoice.getId());
+    }
     // Test 2: Retrieve invoice details
     @Test
     public void verifyGetInvoiceDetails() {

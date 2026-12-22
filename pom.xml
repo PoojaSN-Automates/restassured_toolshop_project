@@ -34,7 +34,7 @@
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
             <version>${testng.version}</version>
-            <scope>test</scope>
+            
         </dependency>
 
         <!-- Jackson: JSON serialization and deserialization -->
